@@ -2,10 +2,11 @@
 
 One aggregate-only entry per active day: counts of AI-assisted engineering sessions, turns, tokens and tool calls. No project names, prompts or paths.
 
-Active days recorded: 58
+Active days recorded: 59
 
 | Day |
 |---|
+| [2026-12-27](entries/2026-12-27.md) |
 | [2026-12-26](entries/2026-12-26.md) |
 | [2026-12-25](entries/2026-12-25.md) |
 | [2026-12-24](entries/2026-12-24.md) |
